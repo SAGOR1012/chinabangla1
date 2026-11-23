@@ -210,35 +210,35 @@ export const products = [
       ['Feature', 'Electrolyte level indicator'],
     ],
   },
-  {
-    id: 'solar-battery',
-    name: 'Solar Battery',
-    subtitle: 'Deep-cycle energy storage',
-    category: 'solar-products',
-    price: 24500,
-    rating: 4.2,
-    stock: 'in',
-    image: null, // TODO: add product photo
-    images: [],
-    short:
-      'Battery for solar energy storage. Contact us for available capacities.',
-    description:
-      'Solar energy storage battery. Add confirmed specifications and a product photo here.',
-    specs: [['Application', 'Solar energy storage']],
-  },
-  {
-    id: 'battery-accessories',
-    name: 'Battery Terminal & Cable Set',
-    subtitle: 'Power accessories',
-    category: 'power-accessories',
-    price: 850,
-    rating: 4.1,
-    stock: 'in',
-    image: null, // TODO: add product photo
-    images: [],
-    short: 'Terminals and cables to complete your battery setup.',
-    description:
-      'Battery accessories for a safe, secure connection. Add confirmed specifications and a product photo here.',
-    specs: [['Application', 'Battery connections']],
-  },
+  // {
+  //   id: 'solar-battery',
+  //   name: 'Solar Battery',
+  //   subtitle: 'Deep-cycle energy storage',
+  //   category: 'solar-products',
+  //   price: 24500,
+  //   rating: 4.2,
+  //   stock: 'in',
+  //   image: null, // TODO: add product photo
+  //   images: [],
+  //   short:
+  //     'Battery for solar energy storage. Contact us for available capacities.',
+  //   description:
+  //     'Solar energy storage battery. Add confirmed specifications and a product photo here.',
+  //   specs: [['Application', 'Solar energy storage']],
+  // },
+  // {
+  //   id: 'battery-accessories',
+  //   name: 'Battery Terminal & Cable Set',
+  //   subtitle: 'Power accessories',
+  //   category: 'power-accessories',
+  //   price: 850,
+  //   rating: 4.1,
+  //   stock: 'in',
+  //   image: null, // TODO: add product photo
+  //   images: [],
+  //   short: 'Terminals and cables to complete your battery setup.',
+  //   description:
+  //     'Battery accessories for a safe, secure connection. Add confirmed specifications and a product photo here.',
+  //   specs: [['Application', 'Battery connections']],
+  // },
 ];

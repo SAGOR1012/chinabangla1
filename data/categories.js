@@ -31,18 +31,18 @@ export const categories = [
     image: '/images/eilong-aluminium.png',
     description: 'Quick chargers dedicated to electric tricycle batteries.',
   },
-  {
-    id: 'solar-products',
-    name: 'Solar Products',
-    icon: 'Sun',
-    image: null,
-    description: 'Solar batteries and products for clean, off-grid energy.',
-  },
-  {
-    id: 'power-accessories',
-    name: 'Power Accessories',
-    icon: 'Cable',
-    image: null,
-    description: 'Terminals, cables and accessories to complete your setup.',
-  },
+  // {
+  //   id: 'solar-products',
+  //   name: 'Solar Products',
+  //   icon: 'Sun',
+  //   image: null,
+  //   description: 'Solar batteries and products for clean, off-grid energy.',
+  // },
+  // {
+  //   id: 'power-accessories',
+  //   name: 'Power Accessories',
+  //   icon: 'Cable',
+  //   image: null,
+  //   description: 'Terminals, cables and accessories to complete your setup.',
+  // },
 ];

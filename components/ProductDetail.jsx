@@ -21,6 +21,31 @@ export default function ProductDetail({ product, categoryName }) {
   const hero = product.featured;
   const wide = gallery[active]?.endsWith('mileage-power.jpg');
 
+  const handleWhatsAppOrder = () => {
+    const phone = '8801335219984';
+
+    const message = `
+Hello, I want to order this product.
+
+Product Name: ${product.name}
+Product Subtitle: ${product.subtitle || 'N/A'}
+Product ID: ${product.id}
+Quantity: ${qty}
+Category: ${categoryName}
+Stock: ${product.stock}
+
+Product Description:
+${product.description}
+
+Please confirm the order and delivery details.
+
+Thank you.
+  `;
+
+    const whatsappURL = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+    window.open(whatsappURL, '_blank');
+  };
   return (
     <div className='container-x grid gap-10 py-10 lg:grid-cols-2 lg:gap-14'>
       <div>
@@ -45,11 +70,11 @@ export default function ProductDetail({ product, categoryName }) {
               sizes='(min-width:1024px) 50vw, 100vw'
             />
           )}
-          {off > 0 && (
+          {/* {off > 0 && (
             <span className='absolute left-0 top-4 bg-brand-red px-3 py-1.5 text-sm font-bold text-white'>
               -{off}%
             </span>
-          )}
+          )} */}
         </div>
         {/* {gallery.length > 1 && (
           <div className='mt-3 flex gap-3'>
@@ -144,13 +169,13 @@ export default function ProductDetail({ product, categoryName }) {
               <Plus size={16} />
             </button>
           </div>
-          <button
+          {/* <button
             className='btn-outline !py-3.5 flex-1'
             disabled={out}
             onClick={() => addToCart(product.id, qty)}>
             <ShoppingCart size={16} /> Add to Cart
-          </button>
-          <button
+          </button> */}
+          {/* <button
             className='btn-red !py-3.5 flex-1'
             disabled={out}
             onClick={() => {
@@ -158,8 +183,16 @@ export default function ProductDetail({ product, categoryName }) {
               router.push('/checkout');
             }}>
             Buy Now
-          </button>
+          </button> */}
           <button
+            className='btn-red  !py-3.5 flex-1'
+            disabled={out}
+            onClick={handleWhatsAppOrder}>
+            <ShoppingCart size={16} />
+            Order on WhatsApp
+          </button>
+          {/* heart button */}
+          {/* <button
             className='btn-outline !px-3.5 !py-3.5'
             onClick={() => toggleWish(product.id)}
             aria-pressed={wishlist.includes(product.id)}
@@ -172,7 +205,7 @@ export default function ProductDetail({ product, categoryName }) {
                   : ''
               }
             />
-          </button>
+          </button> */}
         </div>
         <a
           href={`tel:${site.phone}`}

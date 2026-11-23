@@ -10,6 +10,7 @@ import CTA from '@/components/CTA';
 import Reveal from '@/components/Reveal';
 import Link from 'next/link';
 import { getCategories, getFeaturedProduct, getProducts } from '@/lib/api';
+import ChairmanSection from '@/components/ChairmanSection';
 
 export default async function HomePage() {
   const [categories, featured, products] = await Promise.all([
@@ -43,7 +44,7 @@ export default async function HomePage() {
               View all categories
             </Link>
           </Reveal>
-          <div className='mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3'>
+          <div className='mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4'>
             {categories.map((c, i) => (
               <Reveal
                 key={c.id}
@@ -75,6 +76,7 @@ export default async function HomePage() {
       </section>
       <WhyChooseUs />
       <AboutSection />
+      <ChairmanSection></ChairmanSection>
       <Stats />
       <CTA />
     </>
