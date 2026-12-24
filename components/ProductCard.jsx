@@ -199,13 +199,13 @@ export default function ProductCard({ product, priority = false }) {
             <Price product={product} />
           </div> */}
 
-          <div className='mt-auto flex gap-2 pt-4'>
+          <div className='mt-auto flex gap-1 pt-4'>
             <button
               className='btn-red flex-1 !px-3'
               disabled={product.stock === 'out'}
               onClick={() => addToCart(product.id)}>
               <ShoppingCart size={16} />
-              Add to Cart
+              Add
             </button>
 
             <button

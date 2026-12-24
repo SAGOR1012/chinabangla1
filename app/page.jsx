@@ -22,7 +22,6 @@ export default async function HomePage() {
     <>
       <Hero />
       <HeroSlider />
-      <FeaturedProduct product={featured} />
       <section
         className='section'
         aria-labelledby='cat-title'>
@@ -55,6 +54,7 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+      <FeaturedProduct product={featured} />
       <section
         className='section bg-mist pt-14'
         aria-labelledby='prod-title'>

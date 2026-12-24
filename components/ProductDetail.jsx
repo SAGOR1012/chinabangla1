@@ -23,10 +23,8 @@ export default function ProductDetail({ product, categoryName }) {
 
   const handleWhatsAppOrder = () => {
     const phone = '8801335219984';
-
     const message = `
 Hello, I want to order this product.
-
 Product Name: ${product.name}
 Product Subtitle: ${product.subtitle || 'N/A'}
 Product ID: ${product.id}

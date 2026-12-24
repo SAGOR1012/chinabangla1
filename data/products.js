@@ -13,8 +13,8 @@ export const products = [
     rating: 4.8,
     stock: 'in',
     featured: false,
-    image: '/images/mileage-square.jpg',
-    images: ['/images/mileage-power.jpg', '/images/mileage-square.jpg'],
+    image: '/images/mileage-square.jpeg',
+    images: ['/images/mileage-power.jpg', '/images/mileage-square.jpeg'],
     short:
       'Power that goes the distance. A 400Ah maintenance-free dry battery built for high performance and long life.',
     description:
@@ -64,8 +64,8 @@ export const products = [
     oldPrice: 16200,
     rating: 4.5,
     stock: 'in',
-    image: '/images/mileage-power-water-m225.jpg',
-    images: ['/images/mileage-power-water-m225.jpg'],
+    image: '/images/mileage-power-water-m225.png',
+    images: ['/images/mileage-power-water-m225.png'],
     short: 'Easy bike battery,M-225. World Duty, special for tricycles.',
     description:
       'Mileage Power Easybike Battery  is a water battery made for easy bikes and electric tricycles. The 12V model-225 delivers 200Ah of capacity for daily commercial use.',
@@ -87,8 +87,8 @@ export const products = [
     oldPrice: 16200,
     rating: 4.5,
     stock: 'in',
-    image: '/images/mileage-power-mishuk-water-m460.jpg',
-    images: ['/images/mileage-power-mishuk-water-m460.jpg'],
+    image: '/images/mileage-power-mishuk-water-m460.png',
+    images: ['/images/mileage-power-mishuk-water-m460.png'],
     short: 'Mishuk battery,M-225. World Duty, special for tricycles.',
     description:
       'Mileage Power Easybike Battery  is a water battery made for easy bikes and electric tricycles. The 12V model-225 delivers 200Ah of capacity for daily commercial use.',
@@ -170,46 +170,7 @@ export const products = [
       ['Indicators', 'Power, Charger, Full'],
     ],
   },
-  {
-    id: 'evon-ultra-automotive',
-    name: 'EVON Ultra Automotive Battery',
-    subtitle: 'Model NX120-7',
-    category: 'automotive-battery',
-    price: 17500,
-    oldPrice: 18900,
-    rating: 4.5,
-    stock: 'in',
-    image: '/images/evon-ultra.png',
-    images: ['/images/evon-ultra.png'],
-    short: 'Automotive battery with visible electrolyte level indicator.',
-    description:
-      'EVON Ultra is an automotive battery for cars, with electrolyte level markings on the case for easy checking.',
-    specs: [
-      ['Brand', 'EVON Ultra'],
-      ['Type', 'Automotive battery'],
-      ['Model', 'NX120-7'],
-      ['Feature', 'Electrolyte level indicator'],
-    ],
-  },
-  {
-    id: 'evon-extreme-heavy-duty',
-    name: 'EVON Extreme Heavy Duty Battery',
-    subtitle: 'For buses and trucks',
-    category: 'automotive-battery',
-    price: 21000,
-    rating: 4.3,
-    stock: 'low',
-    image: '/images/evon-extreme.png',
-    images: ['/images/evon-extreme.png'],
-    short: 'Heavy-duty battery for commercial vehicles.',
-    description:
-      'EVON Extreme is a heavy-duty automotive battery built for demanding commercial vehicle use.',
-    specs: [
-      ['Brand', 'EVON Extreme'],
-      ['Type', 'Heavy-duty automotive battery'],
-      ['Feature', 'Electrolyte level indicator'],
-    ],
-  },
+
   // {
   //   id: 'solar-battery',
   //   name: 'Solar Battery',

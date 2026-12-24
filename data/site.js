@@ -42,36 +42,25 @@ export const heroBadges = [
 export const slides = [
   {
     title: 'Power That Moves You',
-    subtitle: 'Reliable batteries for reliable performance.',
+    subtitle:
+      'Reliable batteries for reliable performance Easybike and Mishuk.',
     cta: { label: 'Shop Batteries', href: '/products' },
     theme: 'light',
     images: [
-      { src: '/images/evon-ultra.png', alt: 'EVON Ultra automotive battery' },
       {
-        src: '/images/china-gold.png',
+        src: '/images/mileagepowerwithbox1.png',
+        alt: 'mileagepower1',
+      },
+      {
+        src: '/images/mileagepowerwithbox2.png',
         alt: 'China Gold water battery 12V-200',
       },
     ],
   },
-  // {
-  //   title: 'Mileage Power',
-  //   subtitle: 'Built for performance. Designed for reliability.',
-  //   cta: {
-  //     label: 'Explore Mileage Power',
-  //     href: '/products/mileage-power-400ah',
-  //   },
-  //   theme: 'dark',
-  //   images: [
-  //     {
-  //       src: '/images/mileage-power.jpg',
-  //       alt: 'Mileage Power 400Ah dry battery',
-  //       cover: true,
-  //     },
-  //   ],
-  // },
+
   {
     title: 'Figheter Boss',
-    subtitle: 'Built for performance. Designed for reliability.',
+    subtitle: 'Built for performance. Best for Rikshaw and Mishuk .',
     cta: {
       label: 'Explore Figheter Boss',
       href: '/products/figheter-boss-400ah',
@@ -86,17 +75,17 @@ export const slides = [
     ],
   },
   {
-    title: 'Complete Power Solutions',
-    subtitle: 'Battery, charger, solar and energy solutions under one roof.',
+    title: 'Complete Charging Solutions',
+    subtitle: 'charger and battery solutions under one roof.',
     cta: { label: 'View All Categories', href: '/categories' },
     theme: 'blue',
     images: [
+      { src: '/images/eilong-copper.png', alt: 'Eilong quick charger, copper' },
+      // { src: '/images/china-gold.png', alt: 'China Gold water battery' },
       {
         src: '/images/eilong-aluminium.png',
         alt: 'Eilong quick charger, aluminium',
       },
-      { src: '/images/eilong-copper.png', alt: 'Eilong quick charger, copper' },
-      { src: '/images/china-gold.png', alt: 'China Gold water battery' },
     ],
   },
 ];
@@ -138,5 +127,5 @@ export const stats = [
 export const aboutPoints = [
   'Battery, charger, solar and power accessories under one roof',
   'Own-brand products including Mileage Power, China Gold and Eilong',
-  'Head office in Gulshan and branch office in Hazaribagh, Dhaka',
+  'Head office in Gulshan and branch office / sales center in Hazaribagh, Dhaka',
 ];
